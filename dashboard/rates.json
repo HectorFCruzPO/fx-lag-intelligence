@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-08T21:35:15.666311+00:00",
+  "generated_at": "2026-12-08T22:05:15.433608+00:00",
   "sources": {
     "monex": {
       "rate": 444.69,
       "effective_date": "2026-12-07",
-      "retrieved_at": "2026-12-08T21:30:47.637875+00:00",
+      "retrieved_at": "2026-12-08T22:00:47.530187+00:00",
       "units": "CRC/USD"
     },
     "bccr": {
       "rate": 440.36,
       "effective_date": "2026-12-08",
-      "retrieved_at": "2026-12-08T21:30:03.274866+00:00",
+      "retrieved_at": "2026-12-08T22:00:02.745941+00:00",
       "units": "CRC/USD"
     },
     "promerica": {
       "rate": 434.0,
       "effective_date": null,
-      "retrieved_at": "2026-12-08T21:30:22.255126+00:00",
+      "retrieved_at": "2026-12-08T22:00:22.674904+00:00",
       "units": "CRC/USD"
     }
   },
@@ -211,7 +211,7 @@
       {
         "rate": 444.69,
         "effective_date": "2026-12-07",
-        "retrieved_at": "2026-12-08T21:30:47.637875+00:00",
+        "retrieved_at": "2026-12-08T22:00:47.530187+00:00",
         "units": "CRC/USD"
       }
     ],
@@ -405,7 +405,7 @@
       {
         "rate": 440.36,
         "effective_date": "2026-12-08",
-        "retrieved_at": "2026-12-08T21:30:03.274866+00:00",
+        "retrieved_at": "2026-12-08T22:00:02.745941+00:00",
         "units": "CRC/USD"
       }
     ],
@@ -3330,6 +3330,12 @@
         "rate": 434.0,
         "effective_date": null,
         "retrieved_at": "2026-12-08T21:30:22.255126+00:00",
+        "units": "CRC/USD"
+      },
+      {
+        "rate": 434.0,
+        "effective_date": null,
+        "retrieved_at": "2026-12-08T22:00:22.674904+00:00",
         "units": "CRC/USD"
       }
     ]
