@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-18T23:05:15.410858+00:00",
+  "generated_at": "2026-12-21T15:05:19.406956+00:00",
   "sources": {
     "monex": {
-      "rate": 443.05,
-      "effective_date": "2026-12-17",
-      "retrieved_at": "2026-12-18T23:00:48.077427+00:00",
+      "rate": 443.82,
+      "effective_date": "2026-12-18",
+      "retrieved_at": "2026-12-21T15:00:49.653271+00:00",
       "units": "CRC/USD"
     },
     "bccr": {
-      "rate": 439.93,
-      "effective_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T23:00:03.375369+00:00",
+      "rate": 440.1,
+      "effective_date": "2026-12-21",
+      "retrieved_at": "2026-12-21T15:00:08.492759+00:00",
       "units": "CRC/USD"
     },
     "promerica": {
-      "rate": 431.0,
+      "rate": 432.0,
       "effective_date": null,
-      "retrieved_at": "2026-12-18T23:00:23.371165+00:00",
+      "retrieved_at": "2026-12-21T15:00:24.259871+00:00",
       "units": "CRC/USD"
     }
   },
@@ -243,6 +243,12 @@
         "effective_date": "2026-12-17",
         "retrieved_at": "2026-12-18T23:00:48.077427+00:00",
         "units": "CRC/USD"
+      },
+      {
+        "rate": 443.82,
+        "effective_date": "2026-12-18",
+        "retrieved_at": "2026-12-21T15:00:49.653271+00:00",
+        "units": "CRC/USD"
       }
     ],
     "bccr": [
@@ -466,6 +472,12 @@
         "rate": 439.93,
         "effective_date": "2026-12-18",
         "retrieved_at": "2026-12-18T23:00:03.375369+00:00",
+        "units": "CRC/USD"
+      },
+      {
+        "rate": 440.1,
+        "effective_date": "2026-12-21",
+        "retrieved_at": "2026-12-21T15:00:08.492759+00:00",
         "units": "CRC/USD"
       }
     ],
@@ -3888,6 +3900,12 @@
         "rate": 431.0,
         "effective_date": null,
         "retrieved_at": "2026-12-18T23:00:23.371165+00:00",
+        "units": "CRC/USD"
+      },
+      {
+        "rate": 432.0,
+        "effective_date": null,
+        "retrieved_at": "2026-12-21T15:00:24.259871+00:00",
         "units": "CRC/USD"
       }
     ]
