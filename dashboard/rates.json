@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:05:16.421654+00:00",
+  "generated_at": "2026-12-22T22:35:15.613202+00:00",
   "sources": {
     "monex": {
       "rate": 443.92,
@@ -16,7 +16,7 @@
     "promerica": {
       "rate": 435.0,
       "effective_date": null,
-      "retrieved_at": "2026-12-22T22:00:24.855570+00:00",
+      "retrieved_at": "2026-12-22T22:30:24.098519+00:00",
       "units": "CRC/USD"
     }
   },
@@ -4074,6 +4074,12 @@
         "rate": 435.0,
         "effective_date": null,
         "retrieved_at": "2026-12-22T22:00:24.855570+00:00",
+        "units": "CRC/USD"
+      },
+      {
+        "rate": 435.0,
+        "effective_date": null,
+        "retrieved_at": "2026-12-22T22:30:24.098519+00:00",
         "units": "CRC/USD"
       }
     ]
